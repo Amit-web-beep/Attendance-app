@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Attendance App</title>
+<style>
+body{
+  font-family:Arial;
+  background:#f2f2f2;
+  text-align:center;
+}
+
+.box{
+  width:400px;
+  margin:20px auto;
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 0 10px gray;
+}
+
+.student{
+  border:1px solid #ddd;
+  margin:10px;
+  padding:10px;
+  border-radius:10px;
+}
+
+button{
+  padding:8px 15px;
+  margin:5px;
+}
+
+#summary{
+  margin-top:20px;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>Smart Attendance App</h2>
+
+<div class="student">Amit
+<br>
+<button onclick="mark('Amit',true)">✅ Present</button>
+<button onclick="mark('Amit',false)">❌ Absent</button>
+</div>
+
+<div class="student">Rahul
+<br>
+<button onclick="mark('Rahul',true)">✅ Present</button>
+<button onclick="mark('Rahul',false)">❌ Absent</button>
+</div>
+
+<div class="student">Priya
+<br>
+<button onclick="mark('Priya',true)">✅ Present</button>
+<button onclick="mark('Priya',false)">❌ Absent</button>
+</div>
+
+<div class="student">Rohan
+<br>
+<button onclick="mark('Rohan',true)">✅ Present</button>
+<button onclick="mark('Rohan',false)">❌ Absent</button>
+</div>
+
+<div class="student">Anjali
+<br>
+<button onclick="mark('Anjali',true)">✅ Present</button>
+<button onclick="mark('Anjali',false)">❌ Absent</button>
+</div>
+
+<div class="student">Neha
+<br>
+<button onclick="mark('Neha',true)">✅ Present</button>
+<button onclick="mark('Neha',false)">❌ Absent</button>
+</div>
+
+<div class="student">Karan
+<br>
+<button onclick="mark('Karan',true)">✅ Present</button>
+<button onclick="mark('Karan',false)">❌ Absent</button>
+</div>
+
+<div class="student">Sonia
+<br>
+<button onclick="mark('Sonia',true)">✅ Present</button>
+<button onclick="mark('Sonia',false)">❌ Absent</button>
+</div>
+
+<div id="summary">
+Present: <span id="p">0</span> |
+Absent: <span id="a">0</span>
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+let present = 0;
+let absent = 0;
+
+function mark(name,status){
+  if(status){
+    present++;
+    document.getElementById("p").innerHTML = present;
+    document.getElementById("result").innerHTML +=
+    "<p>✅ " + name + " - Present</p>";
+  }
+  else{
+    absent++;
+    document.getElementById("a").innerHTML = absent;
+    document.getElementById("result").innerHTML +=
+    "<p>❌ " + name + " - Absent</p>";
+  }
+}
+</script>
+
+</body>
+</html>
